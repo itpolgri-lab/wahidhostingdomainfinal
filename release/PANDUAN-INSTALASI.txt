@@ -1,0 +1,46 @@
+WAHID VPS WINHOST 2.0.0 - PAKET DISTRIBUSI FINAL
+=================================================
+
+Isi paket:
+1. Wahid-VPS-WinHost-Setup-2.0.0.exe    -> Installer Windows resmi (disarankan)
+2. Wahid-VPS-WinHost-Portable-2.0.0.zip -> Versi portable, ekstrak lalu jalankan WinHost.exe
+3. PANDUAN-INSTALASI.txt               -> Panduan instalasi dan penggunaan
+4. SHA256SUMS.txt                      -> Checksum SHA256 integritas file
+
+PERSYARATAN SISTEM
+- Windows 10 / Windows 11 (64-bit)
+- Python TIDAK diperlukan untuk menjalankan WinHost (runtime Python sudah dibundel lengkap).
+- Untuk proyek web yang dihosting: pastikan runtime masing-masing proyek terpasang di PC:
+  * PHP/Laravel: php (+ composer)
+  * Node.js / Vite / React / Vue: node (+ npm)
+  * Python web: python (+ pip / virtualenv)
+  * Go: go toolchain
+
+CARA INSTALASI
+1. Mode Installer (Rekomendasi):
+   - Klik kanan 'Wahid-VPS-WinHost-Setup-2.0.0.exe' -> Run as administrator.
+   - Centang opsi 'Buat ikon di Desktop' dan 'Jalankan WinHost otomatis saat login Windows' (cocok untuk PC server VPS).
+   - Klik Install hingga selesai.
+   - Installer otomatis mendaftarkan port 8000 ke Windows Defender Firewall.
+
+2. Mode Portable:
+   - Ekstrak 'Wahid-VPS-WinHost-Portable-2.0.0.zip' ke folder yang Anda inginkan (misal: C:\WinHost).
+   - Buka folder tersebut dan klik dua kali 'WinHost.exe'.
+
+FITUR UTAMA VERSI 2.0.0
+- Reverse Proxy Gateway cerdas di port 8000 dengan auto-port assignment bila bentrok.
+- Cloudflare Tunnel integration (Quick Tunnel & Custom Named Tunnel dengan token terenkripsi DPAPI).
+- Dukungan domain kustom publik per proyek (subdomain langsung ke proyek tanpa bentrok).
+- Auto Host Header Rewriting untuk dev server Node.js & Vite 6 (bebas error 'Blocked request. This host is not allowed').
+- 6 Pilihan corak tema visual modern (Batik Kawung, Grid Blueprint, Dot Matrix, Hexagon, Waves, Polos).
+- Manajemen multi-proyek (PHP Native, Laravel, Node.js, Python Flask/Django/FastAPI, Go, Statis HTML/JS).
+- Single-instance protection (mencegah bentrok port jika aplikasi dibuka dobel).
+
+CATATAN PENTING & LOKASI DATA
+- Konfigurasi proyek disimpan di: %APPDATA%\WinHost\sites.json
+- Token Cloudflare dan konfigurasi tersimpan aman di: %APPDATA%\WinHost\config.json
+- Log aktivitas & crash (bila ada) tersimpan di: %APPDATA%\WinHost\crash.log
+
+VERIFIKASI CHECKSUM (PowerShell)
+Get-FileHash .\Wahid-VPS-WinHost-Setup-2.0.0.exe -Algorithm SHA256
+Bandingkan hasilnya dengan isi SHA256SUMS.txt.

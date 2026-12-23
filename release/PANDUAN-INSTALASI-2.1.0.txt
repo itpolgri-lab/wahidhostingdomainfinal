@@ -1,0 +1,12 @@
+﻿WAHID VPS WINHOST 2.1.0
+========================
+
+Installer: Wahid-VPS-WinHost-Setup-2.1.0.exe
+Portable : Wahid-VPS-WinHost-Portable-2.1.0.zip
+Checksum : SHA256SUMS-2.1.0.txt
+
+Windows 10/11 64-bit. Runtime proyek (PHP, Node.js, Python, Go) dipasang terpisah sesuai kebutuhan.
+Konfigurasi aplikasi disimpan per pengguna di %APPDATA%\WinHost.
+
+Fitur website utama: atur judul, logo, favicon, domain utama, dan gerbang kata sandi dari tab Proyek > Kelola Halaman Utama.
+Gerbang kata sandi hanya berlaku pada domain utama yang diatur. Cloudflare Access tetap disarankan untuk kebijakan akses berbasis akun.

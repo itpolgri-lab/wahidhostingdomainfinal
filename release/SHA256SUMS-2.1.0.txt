@@ -1,0 +1,2 @@
+a4079921bedf5ffc0d374fc17eb2eafecdf29d2a600f868f5c92cf1951fd3e62  Wahid-VPS-WinHost-Portable-2.1.0.zip
+5e5c2eca51f6ceb300accf16be55da82c342d4c243b754e7d5e098bc3f54effd  Wahid-VPS-WinHost-Setup-2.1.0.exe
